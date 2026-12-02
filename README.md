@@ -38,7 +38,7 @@
 ---
 
 ## ⚖️ Copyright & Usage Guidelines  
-© 2025 **Aakash Prajapati** | All Rights Reserved  
+© 2026 **Sohail Asghar** | All Rights Reserved  
 
 - **You are free to use, modify, and distribute** this project under the terms of the **MIT License**.  
 - **Attribution is appreciated but not required.** If you use this project, linking back to the original repository would be great!  
